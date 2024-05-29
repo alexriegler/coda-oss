@@ -39,7 +39,7 @@ namespace logging
  * \brief DefaultLogger extends the Logger class by providing a default Handler
  * which logs all messages to a StandardStream. This can of course be overridden.
  */
-class DefaultLogger : public Logger
+class CODA_OSS_API DefaultLogger : public Logger
 {
 protected:
     Handler* mDefaultHandler;

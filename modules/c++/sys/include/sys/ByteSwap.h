@@ -33,7 +33,7 @@
 #include <stdexcept>
 #include <complex>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #include "ByteSwapValue.h"
 #include "Runnable.h"

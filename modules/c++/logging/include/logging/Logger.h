@@ -33,7 +33,7 @@
 #include <memory>
 #include <sstream>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "logging/Filterer.h"
 #include "logging/LogRecord.h"
 #include "logging/Handler.h"

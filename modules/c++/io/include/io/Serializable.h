@@ -22,7 +22,7 @@
 #ifndef __IO_SERIALIZABLE_H__
 #define __IO_SERIALIZABLE_H__
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #include "io/InputStream.h"
 #include "io/OutputStream.h"

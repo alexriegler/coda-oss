@@ -38,7 +38,7 @@
 #include "sys/Conf.h"
 #include <string.h>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 namespace sys
 {
@@ -129,7 +129,7 @@ protected:
  *  The same operations as in Err for sockets
  *
  */
-struct SocketErr : public Err
+struct CODA_OSS_API SocketErr : public Err
 {
     /*!
      *  Copy constructor.  Takes a right-hand-side

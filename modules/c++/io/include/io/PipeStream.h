@@ -41,7 +41,7 @@ namespace io
  *  \brief captures the standard output from a pipe
  *         and streams it to the specified location
  */
-struct PipeStream : InputStream
+struct CODA_OSS_API PipeStream : InputStream
 {
     /*!
     *  Constructor --

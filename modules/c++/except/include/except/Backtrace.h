@@ -26,6 +26,7 @@
 
 #include <string>
 #include <vector>
+#include <config/Exports.h>
 
 // We know at compile-time whether except::getBacktrace() is supported.
 #if defined(__GNUC__)
@@ -63,7 +64,7 @@ namespace except
  * return with an error message instead of a backtrace if the current
  * configuration is unsupported.
  */
-std::string getBacktrace(bool& supported, std::vector<std::string>& frames);
+CODA_OSS_API std::string getBacktrace(bool& supported, std::vector<std::string>& frames);
 }
 
 #endif // CODA_OSS_except_Backtrace_h_INCLUDED_

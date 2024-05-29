@@ -25,7 +25,7 @@
 #include <import/sys.h>
 #include <io/Seekable.h>
 #include <io/FileInputStream.h>
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "sio/lite/InvalidHeaderException.h"
 #include "sio/lite/StreamReader.h"
 

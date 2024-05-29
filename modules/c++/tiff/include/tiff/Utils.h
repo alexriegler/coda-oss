@@ -32,8 +32,8 @@ class Utils
 {
 public:
 
-    static bool hasGeoTiffIFD(const tiff::IFD* inputIFD);
-    static tiff::IFD* createGeoTiffIFD(tiff::IFD* inputIFD);
+    CODA_OSS_API static bool hasGeoTiffIFD(const tiff::IFD* inputIFD);
+    CODA_OSS_API static tiff::IFD* createGeoTiffIFD(tiff::IFD* inputIFD);
 
 private:
     Utils()

@@ -52,7 +52,7 @@ namespace io
  * \class StandardOutStream
  * \brief Class for writing output streams to stdout
  */
-struct StandardOutStream final : public OutputStream
+struct CODA_OSS_API StandardOutStream final : public OutputStream
 {
     StandardOutStream() = default;
 

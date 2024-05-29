@@ -29,7 +29,7 @@
 
 #include <string>
 #include <str/Manip.h>
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "logging/Formatter.h"
 #include "logging/LogRecord.h"
 

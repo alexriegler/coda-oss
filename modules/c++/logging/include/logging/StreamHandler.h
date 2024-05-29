@@ -28,7 +28,7 @@
 #define __LOGGING_STREAM_HANDLER_H__
 
 #include <memory>
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "logging/LogRecord.h"
 #include "logging/Handler.h"
 #include <import/io.h>

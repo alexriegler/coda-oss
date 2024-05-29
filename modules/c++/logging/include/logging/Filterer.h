@@ -30,7 +30,7 @@
 #include <string>
 #include <map>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #include "logging/Filter.h"
 #include "logging/LogRecord.h"

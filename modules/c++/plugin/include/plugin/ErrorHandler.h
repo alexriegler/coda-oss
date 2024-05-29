@@ -26,11 +26,11 @@
 #include <import/sys.h>
 #include <import/logging.h>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 namespace plugin
 {
-class CODA_OSS_API ErrorHandler
+class CODA_OSS_PLUGIN_API ErrorHandler
 {
 public:
     ErrorHandler() {}
@@ -48,7 +48,7 @@ public:
     virtual void onPluginError(except::Context& c) = 0;
 };
 
-class CODA_OSS_API DefaultErrorHandler : public ErrorHandler
+class CODA_OSS_PLUGIN_API DefaultErrorHandler : public ErrorHandler
 {
 public:
     DefaultErrorHandler(logging::LoggerPtr logger = logging::LoggerPtr());

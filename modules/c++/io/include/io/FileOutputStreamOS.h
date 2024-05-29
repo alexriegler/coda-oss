@@ -25,7 +25,7 @@
 
 #include <string>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #if !defined(USE_IO_STREAMS)
 

@@ -33,7 +33,7 @@
 #include <cstdint>
 
 #include "sys/CPlusPlus.h"
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 namespace sys // should be in coda_oss/, but implementation needs sys::Path
 {

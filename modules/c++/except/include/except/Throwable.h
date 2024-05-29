@@ -31,7 +31,7 @@
 #include <numeric> // std::accumulate
 #include <memory>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "config/compiler_extensions.h"
 #include "config/disable_compiler_warnings.h"
 #include "except/Trace.h"

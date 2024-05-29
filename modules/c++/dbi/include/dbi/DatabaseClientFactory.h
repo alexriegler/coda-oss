@@ -45,7 +45,7 @@ enum DatabaseType
  * \brief Database-independent client object
  * 
  */
-class DatabaseClientFactory
+class CODA_OSS_API DatabaseClientFactory
 {
 public:
 

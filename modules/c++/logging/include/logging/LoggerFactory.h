@@ -45,7 +45,7 @@ namespace logging
  * static getLogger() method. All Loggers are kept as pointers to heap memory,
  * and will get destructed at exit.
  */
-class LoggerManager
+class CODA_OSS_API LoggerManager
 {
 private:
     std::map<std::string, std::shared_ptr<Logger> > mLoggerMap; //! map for storing Loggers
@@ -95,9 +95,9 @@ void debug(const std::string& msg);
 //! Logs a message at the INFO LogLevel to the 'root' logger
 void info(const std::string& msg);
 //! Logs a message at the WARNING LogLevel to the 'root' logger
-void warn(const std::string& msg);
+CODA_OSS_API void warn(const std::string& msg);
 //! Logs a message at the ERROR LogLevel to the 'root' logger
-void error(const std::string& msg);
+CODA_OSS_API void error(const std::string& msg);
 //! Logs a message at the CRITICAL LogLevel to the 'root' logger
 void critical(const std::string& msg);
 

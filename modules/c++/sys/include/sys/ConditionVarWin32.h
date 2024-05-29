@@ -26,7 +26,7 @@
 
 #include <new>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "sys/ConditionVarInterface.h"
 
 #if defined(_WIN32)

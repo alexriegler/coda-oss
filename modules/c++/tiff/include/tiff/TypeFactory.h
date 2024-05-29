@@ -22,7 +22,7 @@
 #ifndef __TIFF_TYPE_FACTORY_H__
 #define __TIFF_TYPE_FACTORY_H__
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #include "tiff/GenericType.h"
 

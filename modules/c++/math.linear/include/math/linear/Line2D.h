@@ -24,12 +24,13 @@
 #define __MATH_LINEAR_LINE_2D_H__
 
 #include <types/RowCol.h>
+#include <config/Exports.h>
 
 namespace math
 {
 namespace linear
 {
-class Line2D
+class CODA_OSS_API Line2D
 {
 public:
     typedef types::RowCol<double> Point;

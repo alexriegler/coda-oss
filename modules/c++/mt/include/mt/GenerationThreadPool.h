@@ -26,7 +26,7 @@
 
 #include <assert.h>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #if !defined(__APPLE_CC__)
 

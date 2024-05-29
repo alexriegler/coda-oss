@@ -257,7 +257,7 @@ protected:
     virtual void removeDirectory(const std::string& pathname) const;
 };
 
-struct DirectoryWin32 final : public AbstractDirectory
+struct CODA_OSS_API DirectoryWin32 final : public AbstractDirectory
 {
     DirectoryWin32() = default;
     virtual ~DirectoryWin32() noexcept(false)

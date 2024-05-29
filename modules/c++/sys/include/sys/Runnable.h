@@ -24,7 +24,7 @@
 #ifndef __SYS_RUNNABLE_H__
 #define __SYS_RUNNABLE_H__
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 namespace sys
 {

@@ -23,7 +23,7 @@
 #ifndef __IO_SEEKABLE_STREAMS_H__
 #define __IO_SEEKABLE_STREAMS_H__
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "io/InputStream.h"
 #include "io/OutputStream.h"
 #include "io/BidirectionalStream.h"

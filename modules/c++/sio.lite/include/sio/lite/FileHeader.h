@@ -28,7 +28,7 @@
 #include <import/except.h>
 #include <import/sys.h>
 #include <import/io.h>
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "sio/lite/UserDataDictionary.h"
 #include "sio/lite/InvalidHeaderException.h"
 #include "sio/lite/UnsupportedDataTypeException.h"

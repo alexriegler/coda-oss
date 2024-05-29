@@ -35,7 +35,7 @@ namespace zip
  *  \brief Creates a zip file which can hold a variable amount of files
  *         in a user defined directory structure.
  */
-class ZipOutputStream: public io::OutputStream
+class CODA_OSS_API ZipOutputStream: public io::OutputStream
 {
 public:
     /*

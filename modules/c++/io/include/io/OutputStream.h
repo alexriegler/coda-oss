@@ -25,7 +25,7 @@
 
 #include <string>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "sys/Dbg.h"
 #include "sys/Conf.h"
 #include "coda_oss/string.h"

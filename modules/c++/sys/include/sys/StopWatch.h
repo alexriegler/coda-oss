@@ -25,11 +25,12 @@
 #define __SYS_STOPWATCH_H__
 
 #include "sys/LocalDateTime.h"
+#include <config/Exports.h>
 
 namespace sys
 {
 
-struct StopWatch
+struct CODA_OSS_API StopWatch
 {
     StopWatch() = default;
     virtual ~StopWatch() = default;
@@ -54,7 +55,7 @@ struct StopWatch
     virtual void clear() = 0;
 };
 
-class RealTimeStopWatch : public StopWatch
+class CODA_OSS_API RealTimeStopWatch : public StopWatch
 {
 protected:
     double mStartTime;
@@ -75,7 +76,7 @@ public:
     void clear() override;
 };
 
-class CPUStopWatch : public StopWatch
+class CODA_OSS_API CPUStopWatch : public StopWatch
 {
 protected:
     clock_t mStartTime;

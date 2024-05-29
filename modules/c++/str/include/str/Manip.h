@@ -1,4 +1,4 @@
-﻿/* =========================================================================
+/* =========================================================================
  * This file is part of str-c++ 
  * =========================================================================
  * 
@@ -30,7 +30,7 @@
 #include <vector>
 
 #include "config/compiler_extensions.h"
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "coda_oss/CPlusPlus.h"
 #include "coda_oss/string.h"
 #include "str/Convert.h"

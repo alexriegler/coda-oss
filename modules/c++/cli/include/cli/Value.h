@@ -29,7 +29,7 @@
 
 #include <import/str.h>
 #include "sys/Conf.h"
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 namespace cli
 {

@@ -28,7 +28,7 @@
 #include <utility>
 #include <vector>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include <import/str.h>
 #include "coda_oss/span.h"
 
@@ -294,7 +294,7 @@ protected:
     OS mOS;
 };
 
-std::ostream& operator<<(std::ostream& os, const sys::Path& path);
+CODA_OSS_API std::ostream& operator<<(std::ostream& os, const sys::Path& path);
 std::istream& operator>>(std::istream& os, sys::Path& path);
 
 // Convert between collections of paths as strings and coda_oss::filesystem::path

@@ -51,7 +51,7 @@ typedef void* DLL_FUNCTION_PTR;
 
 #include "except/Exception.h"
 #include "sys/Err.h"
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 
 namespace sys

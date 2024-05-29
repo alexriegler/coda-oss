@@ -31,7 +31,7 @@
 #include <memory>
 
 #include "config/compiler_extensions.h"
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #include <sys/Mutex.h>
 #include <mt/CriticalSection.h>

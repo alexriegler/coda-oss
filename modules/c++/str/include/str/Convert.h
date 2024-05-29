@@ -35,7 +35,7 @@
 #include <typeinfo>
 #include <gsl/narrow>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "coda_oss/string.h"
 #include "coda_oss/optional.h"
 #include "coda_oss/cstddef.h"

@@ -38,7 +38,7 @@
 #include <stdexcept>
 #include <new>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #include "Span.h"
 

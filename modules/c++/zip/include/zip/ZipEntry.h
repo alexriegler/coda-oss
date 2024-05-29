@@ -34,7 +34,7 @@ namespace zip
  *  Class stores the information about individual elements
  *  in a PKZIP zip file
  */
-class ZipEntry
+class CODA_OSS_API ZipEntry
 {
     enum CompressionMethod
     {
@@ -150,7 +150,7 @@ public:
 /*!
  *  Output stream overload
  */
-std::ostream& operator<<(std::ostream& os, const ZipEntry& ze);
+CODA_OSS_API std::ostream& operator<<(std::ostream& os, const ZipEntry& ze);
 }
 
 #endif

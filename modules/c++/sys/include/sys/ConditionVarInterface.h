@@ -26,7 +26,7 @@
 
 #include <typeinfo>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #include "sys/SystemException.h"
 #include "sys/Mutex.h"

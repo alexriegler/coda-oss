@@ -23,7 +23,7 @@
 #ifndef __IO_COUNTING_STREAMS_H__
 #define __IO_COUNTING_STREAMS_H__
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "io/ProxyStreams.h"
 
 namespace io

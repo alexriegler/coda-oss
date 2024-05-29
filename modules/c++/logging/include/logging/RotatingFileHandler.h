@@ -29,7 +29,7 @@
 
 #include <string>
 #include <iostream>
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "logging/LogRecord.h"
 #include "logging/StreamHandler.h"
 #include <import/io.h>

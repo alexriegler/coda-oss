@@ -35,7 +35,7 @@
 #include "sys/SystemException.h"
 #include "sys/Path.h"
 #include "sys/filesystem.h"
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #ifdef _WIN32
 #    define _SYS_SEEK_CUR FILE_CURRENT

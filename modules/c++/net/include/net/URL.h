@@ -64,7 +64,7 @@ protected:
 };
 
 
-class URL
+class CODA_OSS_API URL
 {
 public:
 

@@ -26,7 +26,7 @@
 #include <string>
 #include <vector>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #if !defined(RE_ENABLE_STD_REGEX)
 #include <re/re_config.h>

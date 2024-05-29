@@ -23,6 +23,8 @@
 #ifndef __NET_CONNECTION_H__
 #define __NET_CONNECTION_H__
 
+#pragma warning( disable : 4251 ) // Only needed when building shared libraries
+
 #include <memory>
 
 #include "net/Socket.h"
@@ -51,7 +53,7 @@ namespace net
  *  the SerializableConnection class, to avoid dealing with the byte
  *  transfer layer.
  */
-class NetConnection : public io::BidirectionalStream
+class CODA_OSS_API NetConnection : public io::BidirectionalStream
 {
 public:
     /*!

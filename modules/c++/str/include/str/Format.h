@@ -30,7 +30,7 @@
 
 #include <string>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 namespace str
 {

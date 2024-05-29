@@ -23,7 +23,7 @@
 #ifndef __IO_SEEKABLE_H__
 #define __IO_SEEKABLE_H__
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 /*!
  *  Unlike in Java, we have chosen to make our InputStream and OutputStream

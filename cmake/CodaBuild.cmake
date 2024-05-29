@@ -564,6 +564,23 @@ function(coda_add_module MODULE_NAME)
     else()
         set(lib_type PUBLIC)
         add_library(${target_name} ${local_sources})
+        set(cpp_local_sources ${local_sources})
+        list(FILTER cpp_local_sources INCLUDE REGEX ".cpp" )
+        list(LENGTH cpp_local_sources number_of_cpp_local_sources)
+        if (number_of_cpp_local_sources GREATER "0")
+          set_target_properties(${target_name} PROPERTIES LINKER_LANGUAGE CXX)
+          if ( target_name STREQUAL "plugin-c++" )
+            set_target_properties(${target_name} PROPERTIES DEFINE_SYMBOL CODA_OSS_PLUGIN_EXPORTS)
+          else()
+            set_target_properties(${target_name} PROPERTIES DEFINE_SYMBOL CODA_OSS_EXPORTS)
+          endif()
+          target_compile_definitions(${target_name} PUBLIC CODA_OSS_DLL)
+        else()
+          set_target_properties(${target_name} PROPERTIES LINKER_LANGUAGE C)
+          if (BUILD_SHARED_LIBS)
+            set_target_properties(${target_name} PROPERTIES WINDOWS_EXPORT_ALL_SYMBOLS ON)
+          endif()
+        endif()
     endif()
 
     target_link_libraries(${target_name} ${lib_type} ${ARG_DEPS})
@@ -588,7 +605,6 @@ function(coda_add_module MODULE_NAME)
             LIBRARY DESTINATION "${CODA_STD_PROJECT_LIB_DIR}"
             ARCHIVE DESTINATION "${CODA_STD_PROJECT_LIB_DIR}"
             RUNTIME DESTINATION "${CODA_STD_PROJECT_BIN_DIR}")
-
     # Set up install destination for headers
     if (EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/${CODA_STD_PROJECT_INCLUDE_DIR}")
         install(DIRECTORY "${CODA_STD_PROJECT_INCLUDE_DIR}/"

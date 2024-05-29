@@ -77,6 +77,12 @@
     #endif
 #endif
 
+#ifdef CODA_OSS_PLUGIN_EXPORTS
+    #define CODA_OSS_PLUGIN_API CODA_OSS_library_export
+#else
+    #define CODA_OSS_PLUGIN_API
+#endif
+
 #if defined(_MSC_VER)
 #pragma warning(disable: 4251) // '...' : class '...' needs to have dll-interface to be used by clients of struct '...'
 #endif

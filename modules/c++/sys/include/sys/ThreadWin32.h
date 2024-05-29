@@ -28,7 +28,7 @@
 
 #include <gsl/narrow>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #ifdef _WIN32
 

@@ -29,7 +29,7 @@
 
 #include <import/io.h>
 #include "sys/Conf.h"
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #include "tiff/GenericType.h"
 

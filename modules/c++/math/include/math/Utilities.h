@@ -28,7 +28,7 @@
 #include <cmath>
 
 #include <sys/Conf.h>
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 namespace math
 {

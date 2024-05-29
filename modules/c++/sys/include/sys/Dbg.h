@@ -105,7 +105,7 @@
 #include <iostream>
 #include <cstdarg>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "config/disable_compiler_warnings.h"
 
 namespace sys
@@ -201,7 +201,7 @@ CODA_OSS_API void dbgPrintf(const char *format, ...) noexcept;
  *  \param format
  *  \param ...  Put in any format value here
  */
-void diePrintf(const char* format, ...) noexcept;
+CODA_OSS_API void diePrintf(const char* format, ...) noexcept;
 }
 
 #define dbg_printf sys::dbgPrintf

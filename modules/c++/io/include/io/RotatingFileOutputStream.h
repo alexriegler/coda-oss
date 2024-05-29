@@ -23,7 +23,7 @@
 #ifndef __IO_ROTATING_FILE_STREAMS_H__
 #define __IO_ROTATING_FILE_STREAMS_H__
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include <import/sys.h>
 #include "io/CountingStreams.h"
 

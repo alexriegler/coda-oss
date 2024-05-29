@@ -92,6 +92,9 @@ elseif(ENABLE_ZIP)
         list(APPEND SOURCES "${SOURCE_DIR}/${src}")
     endforeach()
     add_library(${TARGET_NAME} ${SOURCES})
+    if (BUILD_SHARED_LIBS)
+      set_target_properties(${TARGET_NAME} PROPERTIES WINDOWS_EXPORT_ALL_SYMBOLS ON)
+    endif()
     target_include_directories(${TARGET_NAME}
         PUBLIC "$<BUILD_INTERFACE:${SOURCE_DIR}>"
                "$<INSTALL_INTERFACE:${CODA_STD_PROJECT_INCLUDE_DIR}>")
@@ -100,6 +103,9 @@ elseif(ENABLE_ZIP)
         list(APPEND MINIZIP_SOURCES "${SOURCE_DIR}/contrib/minizip/${src}")
     endforeach()
     add_library(minizip ${MINIZIP_SOURCES})
+    if (BUILD_SHARED_LIBS)
+      set_target_properties(minizip PROPERTIES WINDOWS_EXPORT_ALL_SYMBOLS ON)
+    endif()
     target_link_libraries(minizip PUBLIC z)
     target_include_directories(${TARGET_NAME}
         PUBLIC "$<BUILD_INTERFACE:${SOURCE_DIR}>"

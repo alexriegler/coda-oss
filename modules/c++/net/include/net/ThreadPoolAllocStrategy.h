@@ -143,7 +143,7 @@ public:
  *  picks it up from the queue and hands it to its RequestHandler
  *
  */
-class ThreadPoolAllocStrategy: public AllocStrategy
+class CODA_OSS_API ThreadPoolAllocStrategy: public AllocStrategy
 {
 
     ConnectionThreadPool* mPool;

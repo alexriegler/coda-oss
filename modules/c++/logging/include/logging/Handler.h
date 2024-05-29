@@ -31,7 +31,7 @@
 #include <string>
 #include <mutex>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "logging/LogRecord.h"
 #include "logging/Formatter.h"
 #include "logging/StandardFormatter.h"

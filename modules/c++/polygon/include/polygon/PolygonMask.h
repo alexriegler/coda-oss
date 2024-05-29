@@ -29,7 +29,7 @@
 #include <mem/ScopedArray.h>
 #include <types/RowCol.h>
 #include <types/Range.h>
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 namespace polygon
 {

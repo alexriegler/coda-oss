@@ -88,7 +88,7 @@ public:
  *  request is offered its own thread.
  *
  */
-class PerRequestThreadAllocStrategy : public AllocStrategy
+class CODA_OSS_API PerRequestThreadAllocStrategy : public AllocStrategy
 {
 public:
     //!  Constructor

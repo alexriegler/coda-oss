@@ -24,7 +24,7 @@
 #ifndef __SYS_MUTEX_WIN32_H__
 #define __SYS_MUTEX_WIN32_H__
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #ifdef _WIN32
 #if !defined(USE_NSPR_THREADS)

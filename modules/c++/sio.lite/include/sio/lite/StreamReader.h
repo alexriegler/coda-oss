@@ -23,7 +23,7 @@
 #define __SIO_LITE_STREAM_READER_H__
 
 #include <io/InputStream.h>
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "sio/lite/FileHeader.h"
 
 namespace sio

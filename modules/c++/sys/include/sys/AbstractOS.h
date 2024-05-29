@@ -27,7 +27,7 @@
 #include <vector>
 #include <string>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "sys/Conf.h"
 #include "sys/FileFinder.h"
 #include "sys/SystemException.h"
@@ -414,7 +414,7 @@ protected:
     virtual void removeDirectory(const std::string& pathname) const = 0;
 };
 
-class AbstractDirectory
+class CODA_OSS_API AbstractDirectory
 {
 public:
     AbstractDirectory() = default;

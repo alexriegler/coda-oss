@@ -23,9 +23,11 @@
 #ifndef __IO_BYTE_STREAM_H__
 #define __IO_BYTE_STREAM_H__
 
+#pragma warning( disable : 4251 ) // Only needed when building shared libraries
+
 #include <vector>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "sys/Conf.h"
 #include "except/Error.h"
 #include "except/Exception.h"
@@ -142,5 +144,6 @@ private:
     sys::Off_T mPosition = 0;
 };
 }
+
 
 #endif

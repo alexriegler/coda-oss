@@ -27,7 +27,7 @@
 #include <ostream>
 #include <sstream>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "config/disable_compiler_warnings.h"
 
 /*!

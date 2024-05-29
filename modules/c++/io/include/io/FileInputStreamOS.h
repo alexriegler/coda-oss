@@ -23,7 +23,7 @@
 #ifndef __IO_FILE_INPUT_STREAM_OS_H__
 #define __IO_FILE_INPUT_STREAM_OS_H__
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #if !defined(USE_IO_STREAMS)
 

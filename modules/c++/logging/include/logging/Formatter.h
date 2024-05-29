@@ -28,7 +28,7 @@
 #define CODA_OSS_logging_Formatter_h_INCLUDED_
 
 #include <string>
-#include "config/Exports.h"
+#include <config/Exports.h>
 #include "logging/LogRecord.h"
 #include "import/io.h"
 

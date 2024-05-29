@@ -147,7 +147,7 @@ private:
 bool operator==(const sys::DirectoryEntry::Iterator& lhs,
                 const sys::DirectoryEntry::Iterator& rhs);
 
-bool operator!=(const sys::DirectoryEntry::Iterator& lhs,
+CODA_OSS_API bool operator!=(const sys::DirectoryEntry::Iterator& lhs,
                 const sys::DirectoryEntry::Iterator& rhs);
 
 #endif  // CODA_OSS_sys_DirectoryEntry_h_INCLUDED_

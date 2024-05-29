@@ -47,7 +47,7 @@ typedef SingleThreadedAllocStrategy DefaultAllocStrategy;
  *  Has a pure virtual method for handling the clients.
  *
  */
-class NetConnectionServer
+class CODA_OSS_API NetConnectionServer
 {
 public:
     const static int DEFAULT_BACKLOG = 5;

@@ -283,6 +283,9 @@ else()
 
     add_library(${TARGET_NAME} ${SOURCES})
     target_link_libraries(${TARGET_NAME} PUBLIC ${EXTERNAL_DEPS})
+    if (BUILD_SHARED_LIBS)
+      set_target_properties(${TARGET_NAME} PROPERTIES WINDOWS_EXPORT_ALL_SYMBOLS ON)
+    endif()
 
     set(COMPILE_DEFS_PRIVATE HAVE_CONFIG_H XERCES_BUILDING_LIBRARY)
     if (BUILD_SHARED)

@@ -27,7 +27,7 @@
 #include <vector>
 #include <coda_oss/string.h>
 
-#include "config/Exports.h"
+#include <config/Exports.h>
 
 #include <xml/lite/xml_lite_config.h>
 #ifdef USE_XERCES

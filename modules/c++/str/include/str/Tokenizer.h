@@ -35,6 +35,7 @@
 
 #include <string>
 #include <vector>
+#include <config/Exports.h>
 
 namespace str
 {
@@ -50,7 +51,7 @@ namespace str
  *
  */
 
-class Tokenizer
+class CODA_OSS_API Tokenizer
 {
 public:
     typedef std::vector<std::string> Tokens;

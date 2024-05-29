@@ -29,6 +29,7 @@
 #include "sys/Dbg.h"
 #include "sys/Mutex.h"
 #include "sys/Semaphore.h"
+#include <config/Exports.h>
 
 namespace sys
 {
@@ -39,7 +40,7 @@ namespace sys
  *  simultaneous reads
  *
  */
-struct ReadWriteMutex
+struct CODA_OSS_API ReadWriteMutex
 {
     //!  Constructor
         ReadWriteMutex(int maxReaders) : mSem(gsl::narrow_cast<unsigned int>(maxReaders))

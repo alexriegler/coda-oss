@@ -34,7 +34,6 @@
 #include "sio/lite/InvalidHeaderException.h"
 #include "sio/lite/FileHeader.h"
 
-
 namespace sio
 {
 namespace lite
@@ -48,7 +47,7 @@ namespace lite
  *  may be accessed directly.  Additionally, the writeSIO() routine provides
  *  simpler functionality
  */
-struct FileWriter
+struct CODA_OSS_API FileWriter
 {
     FileWriter(const std::string& outputFile) : mFileName(outputFile), mAdopt(true)
     {
