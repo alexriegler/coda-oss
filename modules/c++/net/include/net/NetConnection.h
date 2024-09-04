@@ -23,7 +23,9 @@
 #ifndef __NET_CONNECTION_H__
 #define __NET_CONNECTION_H__
 
+#ifdef WIN32
 #pragma warning( disable : 4251 ) // Only needed when building shared libraries
+#endif
 
 #include <memory>
 

@@ -23,7 +23,9 @@
 #ifndef __IO_BYTE_STREAM_H__
 #define __IO_BYTE_STREAM_H__
 
+#ifdef WIN32
 #pragma warning( disable : 4251 ) // Only needed when building shared libraries
+#endif
 
 #include <vector>
 
