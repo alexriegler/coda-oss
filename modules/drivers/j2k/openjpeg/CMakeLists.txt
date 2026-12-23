@@ -94,7 +94,9 @@ else()
     endforeach()
 
     add_library(${TARGET_NAME} ${SOURCES})
-    if (NOT BUILD_SHARED_LIBS)
+    if (BUILD_SHARED_LIBS)
+        target_compile_definitions(${TARGET_NAME} PRIVATE OPJ_EXPORTS)
+    else()
         target_compile_definitions(${TARGET_NAME} PUBLIC OPJ_STATIC)
     endif()
     target_include_directories(${TARGET_NAME}
