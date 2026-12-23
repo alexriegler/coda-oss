@@ -94,8 +94,8 @@ public:
     std::string format() const;
 };
 
-std::ostream& operator<<(std::ostream& os, const LocalDateTime& dateTime);
-std::istream& operator>>(std::istream& is, LocalDateTime& dateTime);
+CODA_OSS_API std::ostream& operator<<(std::ostream& os, const LocalDateTime& dateTime);
+CODA_OSS_API std::istream& operator>>(std::istream& is, LocalDateTime& dateTime);
 }
 
 #endif

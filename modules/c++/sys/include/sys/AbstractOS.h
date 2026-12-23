@@ -112,14 +112,14 @@ constexpr auto getSIMDInstructionSet() {
  * \return Result of std::getenv(s) as string
  * \throw sys::SystemException if variable is not set
  */
-std::string getEnv(const std::string& name);
+CODA_OSS_API std::string getEnv(const std::string& name);
 
 /*! 
  * \brief Standard library based method for checking env var existence
  * \param s Environment variable to query
  * \return boolean representing existence of environment variable
  */
-bool isEnvSet(const std::string& name);
+CODA_OSS_API bool isEnvSet(const std::string& name);
 
 /*!
  *  \class AbstractOS
