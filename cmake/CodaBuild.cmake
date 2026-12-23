@@ -450,6 +450,17 @@ function(coda_add_tests)
                 PROPERTIES FOLDER "${ARG_DIRECTORY}/${ARG_MODULE_NAME}/${test_subdir}")
 
             target_link_libraries(${test_target} PRIVATE ${ARG_DEPS})
+
+            if(WIN32 AND BUILD_SHARED_LIBS)
+                add_custom_command(TARGET ${test_target} POST_BUILD
+                    COMMAND ${CMAKE_COMMAND} -E copy -t
+                        "$<TARGET_FILE_DIR:${test_target}>"
+                        $<TARGET_RUNTIME_DLLS:${test_target}>
+                    COMMAND_EXPAND_LISTS
+                    VERBATIM
+                )
+            endif()
+
             target_include_directories(${test_target} PRIVATE ${include_dirs})
 
             # add unit tests to automatic test suite
